@@ -11,19 +11,6 @@ By combining advanced *Random Forest Classification* with cybersecurity domain k
 
 ---
 
-## Output Screenshots
-
-### Landing Page
-![Homepage](https://drive.google.com/uc?export=view&id=1rzTLr9ovOKFGxVpWdJdW3tLM4G7uCmqb)
-
-### Result 1
-![Result](https://drive.google.com/uc?export=view&id=1yMtyhShok9n3rdWZZbE2eLB7gCIixkif)
-
-### Result 2
-![Result](https://drive.google.com/uc?export=view&id=1mkRYU239TZehRSEf2wJR6wpj7UGhAa-R)
-
-
----
 
 ## 🛠 *Technologies Used*
 
@@ -76,7 +63,7 @@ AI-ENHANCED-INTRUSION-DETECTION/
 ```bash
 conda create -n cyber_ids python=3.10
 conda activate cyber_ids
-git clone [https://github.com/Rohitmh09/AI-Enhanced-Intrusion-Detection-System.git]
+git clone https://github.com/mansi891/AI-Enhanced-Intrusion-Detection-System.git
 cd CYBER_PROJECT
 pip install -r requirment.txt
 ```
